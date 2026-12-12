@@ -1,0 +1,2220 @@
+{
+ "generated": 1797044566817,
+ "boss": {
+  "key": "theradras",
+  "name": "Princess Theradras",
+  "dungeon": "Maraudon",
+  "level": 51,
+  "mob_type": "MobTypeElemental",
+  "npc_id": 12201,
+  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-12292.jpg",
+  "dungeon_image": "https://render.worldofwarcraft.com/eu/zones/maraudon-small.jpg",
+  "picked": {
+   "how": "last_run",
+   "when": 1796764918000,
+   "who": [
+    "Uneven-Holiness",
+    "Nevux-Forever",
+    "Macke-Helig",
+    "Habbitar-Zunken",
+    "Gunnar-Gulsot"
+   ]
+  }
+ },
+ "settings": {
+  "fight_seconds": 60,
+  "buffs": "party buffs only",
+  "consumables": "none",
+  "optimized": true,
+  "sim_version": "v1.0.31-level"
+ },
+ "entries": [
+  {
+   "slug": "gunnar-gulsot",
+   "character": "Gunnar Gulsot",
+   "class": "Warlock",
+   "spec": "Affliction",
+   "simmed_as": "Affliction Warlock",
+   "role": "dps",
+   "level": 49,
+   "race": "RaceHuman",
+   "notes": [
+    "demon: Succubus (set in pets.json)"
+   ],
+   "spells_not_learned_yet": [
+    603
+   ],
+   "gear_talent_hash": "5933f50021d89682",
+   "pet": {
+    "summon": "Succubus",
+    "source": "set in pets.json"
+   },
+   "unmapped_items": 0,
+   "stats_check": {
+    "ok": false,
+    "explained": null,
+    "mismatches": [
+     "spell_power"
+    ]
+   },
+   "own": {
+    "dps": 369.7,
+    "dps_stdev": 14.9,
+    "tps": null,
+    "seconds_oom": 3.0,
+    "target": {
+     "name": "Dungeon boss",
+     "dungeon": null,
+     "level": 51
+    },
+    "rotation": {
+     "winner": [
+      "the rotation as written"
+     ],
+     "gain_percent": 0.0
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 18288,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Amplify Curse",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_contagion.jpg"
+      },
+      {
+       "spell_id": 11671,
+       "casts": 3.4,
+       "damage_percent": 19.9,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Corruption",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_abominationexplosion.jpg"
+      },
+      {
+       "spell_id": 11712,
+       "casts": 2.8,
+       "damage_percent": 25.9,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Bane of Agony",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_curseofsargeras.jpg"
+      },
+      {
+       "spell_id": 18880,
+       "casts": 2.1,
+       "damage_percent": 8.0,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Siphon Life",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_requiem.jpg"
+      },
+      {
+       "spell_id": 11659,
+       "casts": 3.2,
+       "damage_percent": 6.6,
+       "when": "on a proc",
+       "cooldown": false,
+       "name": "Shadow Bolt",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_shadowbolt.jpg"
+      },
+      {
+       "spell_id": 6789,
+       "casts": 0.5,
+       "damage_percent": 0.8,
+       "when": null,
+       "cooldown": true,
+       "name": "Death Coil",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_deathcoil.jpg"
+      },
+      {
+       "spell_id": 11688,
+       "casts": 1.8,
+       "damage_percent": 0.0,
+       "when": "under 6% mana",
+       "cooldown": false,
+       "name": "Life Tap",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_burningspirit.jpg"
+      },
+      {
+       "spell_id": 1316697,
+       "casts": 8.1,
+       "damage_percent": 30.5,
+       "when": "filler",
+       "cooldown": false,
+       "name": "Wrack",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_deathknight_hemorrhagicfever.jpg"
+      },
+      {
+       "spell_id": 1311677,
+       "casts": 1.1,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Curse of the Elements",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/warlock_curse_shadow.jpg"
+      }
+     ],
+     "pet_damage_percent": 8.3,
+     "auto_damage_percent": null
+    }
+   },
+   "fingerprint": "023cb76e97db3e9b4cbf0622cbd921d87ff3cbdab5c7dbad011aa882c77590df",
+   "boss": {
+    "dps": 369.7,
+    "dps_stdev": 14.9,
+    "tps": null,
+    "seconds_oom": 3.0,
+    "target": {
+     "name": "Princess Theradras",
+     "dungeon": "Maraudon",
+     "level": 51
+    },
+    "rotation": {
+     "winner": [
+      "the rotation as written"
+     ],
+     "gain_percent": 0.0
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 18288,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Amplify Curse",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_contagion.jpg"
+      },
+      {
+       "spell_id": 11671,
+       "casts": 3.4,
+       "damage_percent": 19.9,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Corruption",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_abominationexplosion.jpg"
+      },
+      {
+       "spell_id": 11712,
+       "casts": 2.8,
+       "damage_percent": 25.9,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Bane of Agony",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_curseofsargeras.jpg"
+      },
+      {
+       "spell_id": 18880,
+       "casts": 2.1,
+       "damage_percent": 8.0,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Siphon Life",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_requiem.jpg"
+      },
+      {
+       "spell_id": 11659,
+       "casts": 3.2,
+       "damage_percent": 6.6,
+       "when": "on a proc",
+       "cooldown": false,
+       "name": "Shadow Bolt",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_shadowbolt.jpg"
+      },
+      {
+       "spell_id": 6789,
+       "casts": 0.5,
+       "damage_percent": 0.8,
+       "when": null,
+       "cooldown": true,
+       "name": "Death Coil",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_deathcoil.jpg"
+      },
+      {
+       "spell_id": 11688,
+       "casts": 1.8,
+       "damage_percent": 0.0,
+       "when": "under 6% mana",
+       "cooldown": false,
+       "name": "Life Tap",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_burningspirit.jpg"
+      },
+      {
+       "spell_id": 1316697,
+       "casts": 8.1,
+       "damage_percent": 30.5,
+       "when": "filler",
+       "cooldown": false,
+       "name": "Wrack",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_deathknight_hemorrhagicfever.jpg"
+      },
+      {
+       "spell_id": 1311677,
+       "casts": 1.1,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Curse of the Elements",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/warlock_curse_shadow.jpg"
+      }
+     ],
+     "pet_damage_percent": 8.3,
+     "auto_damage_percent": null
+    }
+   },
+   "was": {
+    "t": 1796637181378,
+    "level": 48,
+    "own": 349.4,
+    "boss": null,
+    "loot": {
+     "id": 276735,
+     "name": "Tidesong Wand",
+     "quality": "RARE",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135463.jpg",
+     "ilvl": 52,
+     "gain": 12,
+     "count": 3
+    }
+   }
+  },
+  {
+   "slug": "havid-danson",
+   "character": "Havid Danson",
+   "class": "Warrior",
+   "spec": "Protection",
+   "simmed_as": "Protection Warrior",
+   "role": "tank",
+   "level": 37,
+   "race": "RaceGnome",
+   "notes": [
+    "tank: the boss's melee is an estimate (3 x an ordinary creature's damage at its level); it drives rage and threat"
+   ],
+   "spells_not_learned_yet": [
+    1719,
+    21553,
+    23894,
+    23925
+   ],
+   "gear_talent_hash": "dcc8f22e9988e018",
+   "pet": null,
+   "unmapped_items": 0,
+   "stats_check": {
+    "ok": true,
+    "explained": null,
+    "mismatches": []
+   },
+   "own": {
+    "dps": 101.3,
+    "dps_stdev": 7.5,
+    "tps": 390.3,
+    "seconds_oom": 0,
+    "target": {
+     "name": "Dungeon boss",
+     "dungeon": null,
+     "level": 39
+    },
+    "rotation": {
+     "winner": [
+      "the rotation as written"
+     ],
+     "gain_percent": 0.0
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 1259813,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Eureka!",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_gnometoy.jpg"
+      },
+      {
+       "spell_id": 2565,
+       "casts": 10.8,
+       "damage_percent": 0.0,
+       "when": "40 rage or more",
+       "cooldown": false,
+       "name": "Shield Block",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_defend.jpg"
+      },
+      {
+       "spell_id": 8204,
+       "casts": 3.1,
+       "damage_percent": 2.6,
+       "when": null,
+       "cooldown": false,
+       "name": "Thunder Clap",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_thunderclap.jpg"
+      },
+      {
+       "spell_id": 7379,
+       "casts": 11.7,
+       "damage_percent": 38.9,
+       "when": null,
+       "cooldown": false,
+       "name": "Revenge",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_revenge.jpg"
+      },
+      {
+       "spell_id": 8380,
+       "casts": 8.8,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": false,
+       "name": "Sunder Armor",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_sunder.jpg"
+      },
+      {
+       "spell_id": 11554,
+       "casts": 2.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": false,
+       "name": "Demoralizing Shout",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_warcry.jpg"
+      },
+      {
+       "spell_id": 11549,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": "keep it up",
+       "cooldown": true,
+       "name": "Battle Shout",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_battleshout.jpg"
+      },
+      {
+       "spell_id": 11564,
+       "casts": 5.2,
+       "damage_percent": 14.2,
+       "when": "20 rage or more",
+       "cooldown": false,
+       "name": "Heroic Strike",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_rogue_ambush.jpg"
+      },
+      {
+       "spell_id": 2687,
+       "casts": 1.8,
+       "damage_percent": 0.0,
+       "when": "under 90 rage",
+       "cooldown": false,
+       "name": "Bloodrage",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_racial_bloodrage.jpg"
+      },
+      {
+       "spell_id": 20230,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Retaliation",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_challange.jpg"
+      },
+      {
+       "spell_id": 20240,
+       "casts": 4.9,
+       "damage_percent": 7.0,
+       "when": null,
+       "cooldown": false,
+       "name": "Retaliation",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_challange.jpg"
+      },
+      {
+       "spell_id": 71,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Defensive Stance",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_defensivestance.jpg"
+      },
+      {
+       "spell_id": 2457,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Battle Stance",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_offensivestance.jpg"
+      }
+     ],
+     "pet_damage_percent": null,
+     "auto_damage_percent": 37.4
+    }
+   },
+   "fingerprint": "6cfd100c32501d60e3ce4539ef4eacf8bda47564d35e4b37ccec31ec70b4ed07",
+   "boss": {
+    "dps": 73.6,
+    "dps_stdev": 6.1,
+    "tps": 301.3,
+    "seconds_oom": 0,
+    "target": {
+     "name": "Princess Theradras",
+     "dungeon": "Maraudon",
+     "level": 51,
+     "warning": "target is 14 levels above the character; the sim's hit tables stop at 3, so misses are understated and the DPS is too high"
+    },
+    "rotation": {
+     "winner": [
+      "the rotation as written"
+     ],
+     "gain_percent": 0.0
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 12975,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Last Stand",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_ashestoashes.jpg"
+      },
+      {
+       "spell_id": 871,
+       "casts": 0.2,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Shield Wall",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_shieldwall.jpg"
+      },
+      {
+       "spell_id": 1259813,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Eureka!",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_gnometoy.jpg"
+      },
+      {
+       "spell_id": 2565,
+       "casts": 10.7,
+       "damage_percent": 0.0,
+       "when": "40 rage or more",
+       "cooldown": false,
+       "name": "Shield Block",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_defend.jpg"
+      },
+      {
+       "spell_id": 8204,
+       "casts": 3.2,
+       "damage_percent": 2.7,
+       "when": null,
+       "cooldown": false,
+       "name": "Thunder Clap",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_thunderclap.jpg"
+      },
+      {
+       "spell_id": 7379,
+       "casts": 11.6,
+       "damage_percent": 40.7,
+       "when": null,
+       "cooldown": false,
+       "name": "Revenge",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_revenge.jpg"
+      },
+      {
+       "spell_id": 8380,
+       "casts": 8.5,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": false,
+       "name": "Sunder Armor",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_sunder.jpg"
+      },
+      {
+       "spell_id": 11554,
+       "casts": 2.3,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": false,
+       "name": "Demoralizing Shout",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_warcry.jpg"
+      },
+      {
+       "spell_id": 11549,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": "keep it up",
+       "cooldown": true,
+       "name": "Battle Shout",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_battleshout.jpg"
+      },
+      {
+       "spell_id": 11564,
+       "casts": 4.9,
+       "damage_percent": 14.1,
+       "when": "20 rage or more",
+       "cooldown": false,
+       "name": "Heroic Strike",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_rogue_ambush.jpg"
+      },
+      {
+       "spell_id": 2687,
+       "casts": 1.8,
+       "damage_percent": 0.0,
+       "when": "under 90 rage",
+       "cooldown": false,
+       "name": "Bloodrage",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_racial_bloodrage.jpg"
+      },
+      {
+       "spell_id": 20230,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Retaliation",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_challange.jpg"
+      },
+      {
+       "spell_id": 20240,
+       "casts": 5.0,
+       "damage_percent": 7.4,
+       "when": null,
+       "cooldown": false,
+       "name": "Retaliation",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_challange.jpg"
+      },
+      {
+       "spell_id": 71,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Defensive Stance",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_defensivestance.jpg"
+      },
+      {
+       "spell_id": 2457,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Battle Stance",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_offensivestance.jpg"
+      }
+     ],
+     "pet_damage_percent": null,
+     "auto_damage_percent": 35.1
+    }
+   },
+   "was": {
+    "t": 1796637181378,
+    "level": 37,
+    "own": 101.3,
+    "boss": null,
+    "loot": null
+   }
+  },
+  {
+   "slug": "habbitar-zunken",
+   "character": "Habbitar Zunken",
+   "class": "Rogue",
+   "spec": "Combat",
+   "simmed_as": "Combat Rogue",
+   "role": "dps",
+   "level": 49,
+   "race": "RaceGnome",
+   "notes": [
+    "poisons assumed: instant 8926 main hand, 8984 off hand (the API does not show them)"
+   ],
+   "spells_not_learned_yet": [],
+   "gear_talent_hash": "89f50764628f783e",
+   "pet": null,
+   "unmapped_items": 0,
+   "stats_check": {
+    "ok": true,
+    "explained": null,
+    "mismatches": []
+   },
+   "own": {
+    "dps": 261.0,
+    "dps_stdev": 16.5,
+    "tps": null,
+    "seconds_oom": 0,
+    "target": {
+     "name": "Dungeon boss",
+     "dungeon": null,
+     "level": 51
+    },
+    "rotation": {
+     "winner": [
+      "the rotation as written"
+     ],
+     "gain_percent": 0.0
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 11289,
+       "casts": 1.0,
+       "damage_percent": 4.5,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Garrote",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_rogue_garrote.jpg"
+      },
+      {
+       "spell_id": 1857,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Vanish",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_vanish.jpg"
+      },
+      {
+       "spell_id": 13877,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Blade Flurry",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_punishingblow.jpg"
+      },
+      {
+       "spell_id": 1329549,
+       "casts": 6.7,
+       "damage_percent": 1.9,
+       "when": "under 80 energy",
+       "cooldown": false,
+       "name": "Shank",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_theblackarrow.jpg"
+      },
+      {
+       "spell_id": 1259812,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Eureka!",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_gnometoy.jpg"
+      },
+      {
+       "spell_id": 6774,
+       "casts": 3.3,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": false,
+       "name": "Slice and Dice",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_rogue_slicedice.jpg"
+      },
+      {
+       "spell_id": 11299,
+       "casts": 2.9,
+       "damage_percent": 13.2,
+       "when": null,
+       "cooldown": false,
+       "name": "Eviscerate",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_rogue_eviscerate.jpg"
+      },
+      {
+       "spell_id": 11293,
+       "casts": 18.6,
+       "damage_percent": 25.2,
+       "when": null,
+       "cooldown": false,
+       "name": "Sinister Strike",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_ritualofsacrifice.jpg"
+      },
+      {
+       "spell_id": 11353,
+       "casts": 12.4,
+       "damage_percent": 11.2,
+       "when": null,
+       "cooldown": false,
+       "name": "Deadly Poison III",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_rogue_dualweild.jpg"
+      },
+      {
+       "spell_id": 11335,
+       "casts": 8.9,
+       "damage_percent": 3.9,
+       "when": null,
+       "cooldown": false,
+       "name": "Instant Poison IV",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_poisons.jpg"
+      }
+     ],
+     "pet_damage_percent": null,
+     "auto_damage_percent": 40.2
+    }
+   },
+   "fingerprint": "a923d37f556fff0d3ccb8238fb09761c23248ccf17cb44a2e2738ddfaabcf7c3",
+   "boss": {
+    "dps": 257.3,
+    "dps_stdev": 16.3,
+    "tps": null,
+    "seconds_oom": 0,
+    "target": {
+     "name": "Princess Theradras",
+     "dungeon": "Maraudon",
+     "level": 51
+    },
+    "rotation": {
+     "winner": [
+      "the rotation as written"
+     ],
+     "gain_percent": 0.0
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 11289,
+       "casts": 1.0,
+       "damage_percent": 4.6,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Garrote",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_rogue_garrote.jpg"
+      },
+      {
+       "spell_id": 1857,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Vanish",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_vanish.jpg"
+      },
+      {
+       "spell_id": 13877,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Blade Flurry",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_warrior_punishingblow.jpg"
+      },
+      {
+       "spell_id": 1329549,
+       "casts": 6.7,
+       "damage_percent": 1.9,
+       "when": "under 80 energy",
+       "cooldown": false,
+       "name": "Shank",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_theblackarrow.jpg"
+      },
+      {
+       "spell_id": 1259812,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Eureka!",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_gnometoy.jpg"
+      },
+      {
+       "spell_id": 6774,
+       "casts": 3.3,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": false,
+       "name": "Slice and Dice",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_rogue_slicedice.jpg"
+      },
+      {
+       "spell_id": 11299,
+       "casts": 2.9,
+       "damage_percent": 13.3,
+       "when": null,
+       "cooldown": false,
+       "name": "Eviscerate",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_rogue_eviscerate.jpg"
+      },
+      {
+       "spell_id": 11293,
+       "casts": 18.6,
+       "damage_percent": 25.2,
+       "when": null,
+       "cooldown": false,
+       "name": "Sinister Strike",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_ritualofsacrifice.jpg"
+      },
+      {
+       "spell_id": 11335,
+       "casts": 8.9,
+       "damage_percent": 4.0,
+       "when": null,
+       "cooldown": false,
+       "name": "Instant Poison IV",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_poisons.jpg"
+      },
+      {
+       "spell_id": 11353,
+       "casts": 12.4,
+       "damage_percent": 11.2,
+       "when": null,
+       "cooldown": false,
+       "name": "Deadly Poison III",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_rogue_dualweild.jpg"
+      }
+     ],
+     "pet_damage_percent": null,
+     "auto_damage_percent": 40.0
+    }
+   },
+   "was": {
+    "t": 1796637181378,
+    "level": 46,
+    "own": 202.4,
+    "boss": null,
+    "loot": {
+     "id": 9533,
+     "name": "Masons Fraternity Ring",
+     "quality": "RARE",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+     "ilvl": 49,
+     "gain": 24,
+     "count": 6
+    }
+   }
+  },
+  {
+   "slug": "uneven-holiness",
+   "character": "Uneven Holiness",
+   "class": "Paladin",
+   "spec": "Protection",
+   "simmed_as": "Protection Paladin",
+   "role": "tank",
+   "level": 54,
+   "race": "RaceHuman",
+   "notes": [
+    "tank: the boss's melee is an estimate (3 x an ordinary creature's damage at its level); it drives rage and threat"
+   ],
+   "spells_not_learned_yet": [],
+   "gear_talent_hash": "681076f5e2557b41",
+   "pet": null,
+   "unmapped_items": 0,
+   "stats_check": {
+    "ok": true,
+    "explained": null,
+    "mismatches": []
+   },
+   "own": {
+    "dps": 220.4,
+    "dps_stdev": 16.2,
+    "tps": 738.1,
+    "seconds_oom": 3.9,
+    "target": {
+     "name": "Dungeon boss",
+     "dungeon": null,
+     "level": 56
+    },
+    "rotation": {
+     "winner": [
+      "Consecration above 40% mana or in the last 20 s",
+      "no Exorcism",
+      "Holy Strike before Holy Shield"
+     ],
+     "gain_percent": 1.26
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 20422,
+       "casts": 2.4,
+       "damage_percent": 0.0,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Seal of Fury",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_retributionaura.jpg"
+      },
+      {
+       "spell_id": 20923,
+       "casts": 6.3,
+       "damage_percent": 0.0,
+       "when": "over 40% mana",
+       "cooldown": false,
+       "name": "Consecration",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_innerfire.jpg"
+      },
+      {
+       "spell_id": 10332,
+       "casts": 9.6,
+       "damage_percent": 12.8,
+       "when": null,
+       "cooldown": false,
+       "name": "Holy Strike",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/classicon_paladin.jpg"
+      },
+      {
+       "spell_id": 20928,
+       "casts": 5.6,
+       "damage_percent": 13.8,
+       "when": null,
+       "cooldown": false,
+       "name": "Holy Shield",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_blessingofprotection.jpg"
+      },
+      {
+       "spell_id": 20308,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Seal of the Crusader",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_holysmite.jpg"
+      },
+      {
+       "spell_id": 10300,
+       "casts": 1.0,
+       "damage_percent": 3.8,
+       "when": null,
+       "cooldown": false,
+       "name": "Retribution Aura",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_auraoflight.jpg"
+      },
+      {
+       "spell_id": 25780,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Righteous Fury",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_sealoffury.jpg"
+      },
+      {
+       "spell_id": 20303,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Judgement of the Crusader",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_holysmite.jpg"
+      },
+      {
+       "spell_id": 20413,
+       "casts": 8.2,
+       "damage_percent": 13.3,
+       "when": null,
+       "cooldown": false,
+       "name": "Judgement of Fury",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_retributionaura.jpg"
+      },
+      {
+       "spell_id": 20232,
+       "casts": 8.2,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": false,
+       "name": "Judgement of Fury",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_retributionaura.jpg"
+      },
+      {
+       "spell_id": 1311015,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Templar's Bulwark",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_paladin_shieldofthetemplar.jpg"
+      }
+     ],
+     "pet_damage_percent": null,
+     "auto_damage_percent": 18.7
+    }
+   },
+   "fingerprint": "2103cb3f8a03b6526b26e9a37fcc56934375e33030a13437b68a560f338db528",
+   "boss": {
+    "dps": 238.8,
+    "dps_stdev": 15.5,
+    "tps": 791.5,
+    "seconds_oom": 3.3,
+    "target": {
+     "name": "Princess Theradras",
+     "dungeon": "Maraudon",
+     "level": 51
+    },
+    "rotation": {
+     "winner": [
+      "Consecration above 40% mana or in the last 20 s",
+      "no Exorcism",
+      "Holy Strike before Holy Shield"
+     ],
+     "gain_percent": 1.28
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 20422,
+       "casts": 2.4,
+       "damage_percent": 0.0,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Seal of Fury",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_retributionaura.jpg"
+      },
+      {
+       "spell_id": 20923,
+       "casts": 6.4,
+       "damage_percent": 0.0,
+       "when": "over 40% mana",
+       "cooldown": false,
+       "name": "Consecration",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_innerfire.jpg"
+      },
+      {
+       "spell_id": 10332,
+       "casts": 9.6,
+       "damage_percent": 13.0,
+       "when": null,
+       "cooldown": false,
+       "name": "Holy Strike",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/classicon_paladin.jpg"
+      },
+      {
+       "spell_id": 20928,
+       "casts": 5.6,
+       "damage_percent": 13.0,
+       "when": null,
+       "cooldown": false,
+       "name": "Holy Shield",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_blessingofprotection.jpg"
+      },
+      {
+       "spell_id": 20303,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Judgement of the Crusader",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_holysmite.jpg"
+      },
+      {
+       "spell_id": 20232,
+       "casts": 8.2,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": false,
+       "name": "Judgement of Fury",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_retributionaura.jpg"
+      },
+      {
+       "spell_id": 20413,
+       "casts": 8.2,
+       "damage_percent": 12.8,
+       "when": null,
+       "cooldown": false,
+       "name": "Judgement of Fury",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_retributionaura.jpg"
+      },
+      {
+       "spell_id": 10300,
+       "casts": 1.0,
+       "damage_percent": 3.3,
+       "when": null,
+       "cooldown": false,
+       "name": "Retribution Aura",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_auraoflight.jpg"
+      },
+      {
+       "spell_id": 1311015,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Templar's Bulwark",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_paladin_shieldofthetemplar.jpg"
+      },
+      {
+       "spell_id": 25780,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Righteous Fury",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_sealoffury.jpg"
+      },
+      {
+       "spell_id": 20308,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Seal of the Crusader",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_holysmite.jpg"
+      }
+     ],
+     "pet_damage_percent": null,
+     "auto_damage_percent": 20.4
+    }
+   },
+   "was": {
+    "t": 1796637181378,
+    "level": 50,
+    "own": 193.7,
+    "boss": null,
+    "loot": {
+     "id": 16735,
+     "name": "Bracers of Valor",
+     "quality": "RARE",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
+     "ilvl": 57,
+     "gain": 21,
+     "count": 4
+    }
+   }
+  },
+  {
+   "slug": "nevux-forever",
+   "character": "Nevux Forever",
+   "class": "Hunter",
+   "spec": "Beast Mastery",
+   "simmed_as": "Beast Mastery Hunter",
+   "role": "dps",
+   "level": 50,
+   "race": "RaceNightElf",
+   "notes": [
+    "quiver assumed: QuickdrawQuiver (the API does not show bags)",
+    "pet: Cat, a Starving Mountain Lion (Cat), the one out at last logout"
+   ],
+   "spells_not_learned_yet": [],
+   "gear_talent_hash": "e033f15f7ecd9dd5",
+   "pet": {
+    "name": "Cat",
+    "creature": "Starving Mountain Lion",
+    "family": "Cat"
+   },
+   "unmapped_items": 0,
+   "stats_check": {
+    "ok": false,
+    "explained": null,
+    "mismatches": [
+     "intellect"
+    ]
+   },
+   "own": {
+    "dps": 338.1,
+    "dps_stdev": 16.0,
+    "tps": null,
+    "seconds_oom": 9.3,
+    "target": {
+     "name": "Dungeon boss",
+     "dungeon": null,
+     "level": 52
+    },
+    "rotation": {
+     "winner": [
+      "the rotation as written"
+     ],
+     "gain_percent": 0.0
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 14324,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Hunter's Mark",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_snipershot.jpg"
+      },
+      {
+       "spell_id": 13554,
+       "casts": 4.0,
+       "damage_percent": 12.2,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Serpent Sting",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_quickshot.jpg"
+      },
+      {
+       "spell_id": 1293526,
+       "casts": 6.2,
+       "damage_percent": 2.5,
+       "when": null,
+       "cooldown": false,
+       "name": "Summon Hawk",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_animalhandler.jpg"
+      },
+      {
+       "spell_id": 14285,
+       "casts": 3.0,
+       "damage_percent": 3.5,
+       "when": null,
+       "cooldown": false,
+       "name": "Arcane Shot",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_impalingbolt.jpg"
+      },
+      {
+       "spell_id": 20902,
+       "casts": 6.0,
+       "damage_percent": 9.5,
+       "when": null,
+       "cooldown": false,
+       "name": "Aimed Shot",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_spear_07.jpg"
+      },
+      {
+       "spell_id": 19574,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Bestial Wrath",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_druid_ferociousbite.jpg"
+      },
+      {
+       "spell_id": 14321,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Aspect of the Hawk",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_ravenform.jpg"
+      },
+      {
+       "spell_id": 1259799,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Elune's Light",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_moonglow.jpg"
+      },
+      {
+       "spell_id": 19883,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Track Humanoids",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_prayerofhealing.jpg"
+      },
+      {
+       "spell_id": 3045,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Rapid Fire",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_runningshot.jpg"
+      }
+     ],
+     "pet_damage_percent": 42.2,
+     "auto_damage_percent": 29.1
+    }
+   },
+   "fingerprint": "f1baa4f4b48210260bfa101f24bb68d730c3bece1eb5d85e6d652a3f5f910d5e",
+   "boss": {
+    "dps": 349.8,
+    "dps_stdev": 16.1,
+    "tps": null,
+    "seconds_oom": 9.2,
+    "target": {
+     "name": "Princess Theradras",
+     "dungeon": "Maraudon",
+     "level": 51
+    },
+    "rotation": {
+     "winner": [
+      "the rotation as written"
+     ],
+     "gain_percent": 0.0
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 14324,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Hunter's Mark",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_snipershot.jpg"
+      },
+      {
+       "spell_id": 13554,
+       "casts": 4.0,
+       "damage_percent": 11.9,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Serpent Sting",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_quickshot.jpg"
+      },
+      {
+       "spell_id": 1293526,
+       "casts": 6.2,
+       "damage_percent": 2.4,
+       "when": null,
+       "cooldown": false,
+       "name": "Summon Hawk",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_animalhandler.jpg"
+      },
+      {
+       "spell_id": 14285,
+       "casts": 3.0,
+       "damage_percent": 3.4,
+       "when": null,
+       "cooldown": false,
+       "name": "Arcane Shot",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_impalingbolt.jpg"
+      },
+      {
+       "spell_id": 20902,
+       "casts": 6.0,
+       "damage_percent": 9.4,
+       "when": null,
+       "cooldown": false,
+       "name": "Aimed Shot",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_spear_07.jpg"
+      },
+      {
+       "spell_id": 19880,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Track Elementals",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_frost_summonwaterelemental.jpg"
+      },
+      {
+       "spell_id": 14321,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Aspect of the Hawk",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_ravenform.jpg"
+      },
+      {
+       "spell_id": 3045,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Rapid Fire",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_runningshot.jpg"
+      },
+      {
+       "spell_id": 1259799,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Elune's Light",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_moonglow.jpg"
+      },
+      {
+       "spell_id": 19574,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Bestial Wrath",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_druid_ferociousbite.jpg"
+      }
+     ],
+     "pet_damage_percent": 43.1,
+     "auto_damage_percent": 28.6
+    }
+   },
+   "was": {
+    "t": 1796637181378,
+    "level": 48,
+    "own": 300.2,
+    "boss": null,
+    "loot": {
+     "id": 17713,
+     "name": "Blackstone Ring",
+     "quality": "RARE",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg",
+     "ilvl": 54,
+     "gain": 17,
+     "count": 6
+    }
+   }
+  },
+  {
+   "slug": "macke-helig",
+   "character": "Macke Helig",
+   "class": "Priest",
+   "spec": "Shadow",
+   "simmed_as": "Shadow Priest",
+   "role": "dps",
+   "level": 49,
+   "race": "RaceHuman",
+   "notes": [],
+   "spells_not_learned_yet": [],
+   "gear_talent_hash": "fc7336adb37c893b",
+   "pet": null,
+   "unmapped_items": 0,
+   "stats_check": {
+    "ok": true,
+    "explained": null,
+    "mismatches": []
+   },
+   "own": {
+    "dps": 294.8,
+    "dps_stdev": 11.8,
+    "tps": null,
+    "seconds_oom": 0,
+    "target": {
+     "name": "Dungeon boss",
+     "dungeon": null,
+     "level": 51
+    },
+    "rotation": {
+     "winner": [
+      "the rotation as written"
+     ],
+     "gain_percent": 0.0
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 10892,
+       "casts": 3.0,
+       "damage_percent": 15.3,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Shadow Word: Pain",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_shadowwordpain.jpg"
+      },
+      {
+       "spell_id": 19278,
+       "casts": 3.0,
+       "damage_percent": 11.3,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Devouring Plague",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_devouringplague.jpg"
+      },
+      {
+       "spell_id": 10945,
+       "casts": 7.6,
+       "damage_percent": 22.8,
+       "when": null,
+       "cooldown": false,
+       "name": "Mind Blast",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_unholyfrenzy.jpg"
+      },
+      {
+       "spell_id": 1309635,
+       "casts": 3.0,
+       "damage_percent": 12.2,
+       "when": null,
+       "cooldown": false,
+       "name": "Shadow Word: Death",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_demonicfortitude.jpg"
+      },
+      {
+       "spell_id": 17313,
+       "casts": 11.9,
+       "damage_percent": 38.4,
+       "when": "filler",
+       "cooldown": false,
+       "name": "Mind Flay",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_siphonmana.jpg"
+      }
+     ],
+     "pet_damage_percent": null,
+     "auto_damage_percent": null
+    }
+   },
+   "fingerprint": "34d6bd5f8f82019748b790ee276e8bd64e3f4a24cc984b94d77d39907b40a38d",
+   "boss": {
+    "dps": 294.8,
+    "dps_stdev": 11.8,
+    "tps": null,
+    "seconds_oom": 0,
+    "target": {
+     "name": "Princess Theradras",
+     "dungeon": "Maraudon",
+     "level": 51
+    },
+    "rotation": {
+     "winner": [
+      "the rotation as written"
+     ],
+     "gain_percent": 0.0
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 10892,
+       "casts": 3.0,
+       "damage_percent": 15.3,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Shadow Word: Pain",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_shadowwordpain.jpg"
+      },
+      {
+       "spell_id": 19278,
+       "casts": 3.0,
+       "damage_percent": 11.3,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Devouring Plague",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_devouringplague.jpg"
+      },
+      {
+       "spell_id": 10945,
+       "casts": 7.6,
+       "damage_percent": 22.8,
+       "when": null,
+       "cooldown": false,
+       "name": "Mind Blast",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_unholyfrenzy.jpg"
+      },
+      {
+       "spell_id": 1309635,
+       "casts": 3.0,
+       "damage_percent": 12.2,
+       "when": null,
+       "cooldown": false,
+       "name": "Shadow Word: Death",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_demonicfortitude.jpg"
+      },
+      {
+       "spell_id": 17313,
+       "casts": 11.9,
+       "damage_percent": 38.4,
+       "when": "filler",
+       "cooldown": false,
+       "name": "Mind Flay",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_siphonmana.jpg"
+      }
+     ],
+     "pet_damage_percent": null,
+     "auto_damage_percent": null
+    }
+   },
+   "was": {
+    "t": 1796637181378,
+    "level": 47,
+    "own": 280.8,
+    "boss": null,
+    "loot": {
+     "id": 17710,
+     "name": "Charstone Dirk",
+     "quality": "RARE",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135650.jpg",
+     "ilvl": 54,
+     "gain": 7,
+     "count": 3
+    }
+   }
+  },
+  {
+   "slug": "pony-uneven",
+   "character": "Pony Uneven",
+   "class": "Shaman",
+   "spec": "Elemental",
+   "simmed_as": "Elemental Shaman",
+   "role": "dps",
+   "level": 60,
+   "race": "RaceDwarf",
+   "notes": [],
+   "spells_not_learned_yet": [],
+   "gear_talent_hash": "7d853d069915492a",
+   "pet": null,
+   "unmapped_items": 0,
+   "stats_check": {
+    "ok": true,
+    "explained": null,
+    "mismatches": []
+   },
+   "own": {
+    "dps": 405.3,
+    "dps_stdev": 23.2,
+    "tps": null,
+    "seconds_oom": 0,
+    "target": {
+     "name": "Dungeon boss",
+     "dungeon": null,
+     "level": 62
+    },
+    "rotation": {
+     "winner": [
+      "Chain Lightning on cooldown"
+     ],
+     "gain_percent": 1.17
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 10438,
+       "casts": 1.0,
+       "damage_percent": 5.8,
+       "when": null,
+       "cooldown": false,
+       "name": "Searing Totem",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_fire_searingtotem.jpg"
+      },
+      {
+       "spell_id": 10448,
+       "casts": 3.0,
+       "damage_percent": 12.1,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Flame Shock",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_fire_flameshock.jpg"
+      },
+      {
+       "spell_id": 10605,
+       "casts": 11.3,
+       "damage_percent": 38.0,
+       "when": null,
+       "cooldown": false,
+       "name": "Chain Lightning",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_chainlightning.jpg"
+      },
+      {
+       "spell_id": 10414,
+       "casts": 1.1,
+       "damage_percent": 3.2,
+       "when": "on a proc",
+       "cooldown": false,
+       "name": "Earth Shock",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_earthshock.jpg"
+      },
+      {
+       "spell_id": 15208,
+       "casts": 15.4,
+       "damage_percent": 40.8,
+       "when": "filler",
+       "cooldown": false,
+       "name": "Lightning Bolt",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_lightning.jpg"
+      },
+      {
+       "spell_id": 16166,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Lightning Mastery",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_unrelentingstorm.jpg"
+      }
+     ],
+     "pet_damage_percent": null,
+     "auto_damage_percent": null
+    }
+   },
+   "fingerprint": "043a56e47a2d67383905073b5136e5fc5204108f5156ebbd30c26b0441e112a0",
+   "boss": {
+    "dps": 405.3,
+    "dps_stdev": 23.2,
+    "tps": null,
+    "seconds_oom": 0,
+    "target": {
+     "name": "Princess Theradras",
+     "dungeon": "Maraudon",
+     "level": 51
+    },
+    "rotation": {
+     "winner": [
+      "Chain Lightning on cooldown"
+     ],
+     "gain_percent": 1.17
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 10438,
+       "casts": 1.0,
+       "damage_percent": 5.8,
+       "when": null,
+       "cooldown": false,
+       "name": "Searing Totem",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_fire_searingtotem.jpg"
+      },
+      {
+       "spell_id": 10448,
+       "casts": 3.0,
+       "damage_percent": 12.1,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Flame Shock",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_fire_flameshock.jpg"
+      },
+      {
+       "spell_id": 10605,
+       "casts": 11.3,
+       "damage_percent": 38.0,
+       "when": null,
+       "cooldown": false,
+       "name": "Chain Lightning",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_chainlightning.jpg"
+      },
+      {
+       "spell_id": 10414,
+       "casts": 1.1,
+       "damage_percent": 3.2,
+       "when": "on a proc",
+       "cooldown": false,
+       "name": "Earth Shock",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_earthshock.jpg"
+      },
+      {
+       "spell_id": 15208,
+       "casts": 15.4,
+       "damage_percent": 40.8,
+       "when": "filler",
+       "cooldown": false,
+       "name": "Lightning Bolt",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_lightning.jpg"
+      },
+      {
+       "spell_id": 16166,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Lightning Mastery",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_unrelentingstorm.jpg"
+      }
+     ],
+     "pet_damage_percent": null,
+     "auto_damage_percent": null
+    }
+   },
+   "was": {
+    "t": 1796637181378,
+    "level": 60,
+    "own": 395.6,
+    "boss": null,
+    "loot": {
+     "id": 11302,
+     "name": "Uther's Strength",
+     "quality": "RARE",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133439.jpg",
+     "ilvl": 52,
+     "gain": 51,
+     "count": 11
+    }
+   }
+  },
+  {
+   "slug": "jakth-und",
+   "character": "Jakth Und",
+   "class": "Hunter",
+   "spec": "Beast Mastery",
+   "simmed_as": "Beast Mastery Hunter",
+   "role": "dps",
+   "level": 49,
+   "race": "RaceNightElf",
+   "notes": [
+    "bullets 11284 simmed as JaggedArrow, the arrow of the same damage",
+    "quiver assumed: QuickdrawQuiver (the API does not show bags)",
+    "pet: Pantera, a Elder Shadowmaw Panther (Cat), the one out at last logout"
+   ],
+   "spells_not_learned_yet": [
+    19879
+   ],
+   "gear_talent_hash": "958ec35b5c18bb3e",
+   "pet": {
+    "name": "Pantera",
+    "creature": "Elder Shadowmaw Panther",
+    "family": "Cat"
+   },
+   "unmapped_items": 0,
+   "stats_check": {
+    "ok": false,
+    "explained": null,
+    "mismatches": [
+     "ranged_crit"
+    ]
+   },
+   "own": {
+    "dps": 311.8,
+    "dps_stdev": 15.3,
+    "tps": null,
+    "seconds_oom": 8.4,
+    "target": {
+     "name": "Dungeon boss",
+     "dungeon": null,
+     "level": 51
+    },
+    "rotation": {
+     "winner": [
+      "the rotation as written"
+     ],
+     "gain_percent": 0.0
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 14324,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Hunter's Mark",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_snipershot.jpg"
+      },
+      {
+       "spell_id": 13553,
+       "casts": 4.3,
+       "damage_percent": 11.4,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Serpent Sting",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_quickshot.jpg"
+      },
+      {
+       "spell_id": 1293526,
+       "casts": 6.3,
+       "damage_percent": 2.8,
+       "when": null,
+       "cooldown": false,
+       "name": "Summon Hawk",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_animalhandler.jpg"
+      },
+      {
+       "spell_id": 14285,
+       "casts": 2.9,
+       "damage_percent": 3.5,
+       "when": null,
+       "cooldown": false,
+       "name": "Arcane Shot",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_impalingbolt.jpg"
+      },
+      {
+       "spell_id": 20902,
+       "casts": 6.0,
+       "damage_percent": 9.6,
+       "when": null,
+       "cooldown": false,
+       "name": "Aimed Shot",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_spear_07.jpg"
+      },
+      {
+       "spell_id": 1259799,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Elune's Light",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_moonglow.jpg"
+      },
+      {
+       "spell_id": 19574,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Bestial Wrath",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_druid_ferociousbite.jpg"
+      },
+      {
+       "spell_id": 14321,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Aspect of the Hawk",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_ravenform.jpg"
+      },
+      {
+       "spell_id": 19883,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Track Humanoids",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_holy_prayerofhealing.jpg"
+      },
+      {
+       "spell_id": 3045,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Rapid Fire",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_runningshot.jpg"
+      }
+     ],
+     "pet_damage_percent": 45.8,
+     "auto_damage_percent": 26.9
+    }
+   },
+   "fingerprint": "35871e2d848efa5db7c6055dff18531a74ab323fa02d019a4700b694c88041a1",
+   "boss": {
+    "dps": 311.8,
+    "dps_stdev": 15.3,
+    "tps": null,
+    "seconds_oom": 8.4,
+    "target": {
+     "name": "Princess Theradras",
+     "dungeon": "Maraudon",
+     "level": 51
+    },
+    "rotation": {
+     "winner": [
+      "the rotation as written"
+     ],
+     "gain_percent": 0.0
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 14324,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Hunter's Mark",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_snipershot.jpg"
+      },
+      {
+       "spell_id": 13553,
+       "casts": 4.3,
+       "damage_percent": 11.4,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Serpent Sting",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_quickshot.jpg"
+      },
+      {
+       "spell_id": 1293526,
+       "casts": 6.3,
+       "damage_percent": 2.8,
+       "when": null,
+       "cooldown": false,
+       "name": "Summon Hawk",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_animalhandler.jpg"
+      },
+      {
+       "spell_id": 14285,
+       "casts": 2.9,
+       "damage_percent": 3.5,
+       "when": null,
+       "cooldown": false,
+       "name": "Arcane Shot",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_impalingbolt.jpg"
+      },
+      {
+       "spell_id": 20902,
+       "casts": 6.0,
+       "damage_percent": 9.6,
+       "when": null,
+       "cooldown": false,
+       "name": "Aimed Shot",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_spear_07.jpg"
+      },
+      {
+       "spell_id": 19574,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Bestial Wrath",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_druid_ferociousbite.jpg"
+      },
+      {
+       "spell_id": 3045,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Rapid Fire",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/ability_hunter_runningshot.jpg"
+      },
+      {
+       "spell_id": 19880,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Track Elementals",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_frost_summonwaterelemental.jpg"
+      },
+      {
+       "spell_id": 1259799,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Elune's Light",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_moonglow.jpg"
+      },
+      {
+       "spell_id": 14321,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Aspect of the Hawk",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_ravenform.jpg"
+      }
+     ],
+     "pet_damage_percent": 45.8,
+     "auto_damage_percent": 26.9
+    }
+   },
+   "was": {
+    "t": 1796637181378,
+    "level": 46,
+    "own": 259.0,
+    "boss": null,
+    "loot": {
+     "id": 13128,
+     "name": "High Bergg Helm",
+     "quality": "RARE",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133120.jpg",
+     "ilvl": 47,
+     "gain": 8,
+     "count": 3
+    }
+   }
+  },
+  {
+   "slug": "sol-brend",
+   "character": "Sol Brend",
+   "class": "Druid",
+   "spec": "Balance",
+   "simmed_as": "Balance Druid",
+   "role": "dps",
+   "level": 14,
+   "race": "RaceNightElf",
+   "notes": [
+    "rotation tuned at level 14 (Wrath and Moonfire); not yet checked on a druid who has Starfire, Insect Swarm or Moonkin Form"
+   ],
+   "spells_not_learned_yet": [
+    9876,
+    24858,
+    24977
+   ],
+   "gear_talent_hash": "dd5ee21bec021e42",
+   "pet": null,
+   "unmapped_items": 1,
+   "stats_check": {
+    "ok": true,
+    "explained": null,
+    "mismatches": []
+   },
+   "own": {
+    "dps": 18.4,
+    "dps_stdev": 0.9,
+    "tps": null,
+    "seconds_oom": 0.3,
+    "target": {
+     "name": "Dungeon boss",
+     "dungeon": null,
+     "level": 16
+    },
+    "rotation": {
+     "winner": [
+      "no down-ranking",
+      "Wrath before Starfire"
+     ],
+     "gain_percent": 2.72
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 8924,
+       "casts": 5.3,
+       "damage_percent": 17.9,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Moonfire",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_starfall.jpg"
+      },
+      {
+       "spell_id": 5178,
+       "casts": 31.0,
+       "damage_percent": 82.1,
+       "when": "filler",
+       "cooldown": false,
+       "name": "Wrath",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_abolishmagic.jpg"
+      },
+      {
+       "spell_id": 1259799,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Elune's Light",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_moonglow.jpg"
+      }
+     ],
+     "pet_damage_percent": null,
+     "auto_damage_percent": null
+    }
+   },
+   "fingerprint": "79ae8653750d63153f50f3029b33cf2c8e395e492a04c57e25c6126772a8f21d",
+   "boss": {
+    "dps": 16.4,
+    "dps_stdev": 1.3,
+    "tps": null,
+    "seconds_oom": 0.5,
+    "target": {
+     "name": "Princess Theradras",
+     "dungeon": "Maraudon",
+     "level": 51,
+     "warning": "target is 37 levels above the character; the sim's hit tables stop at 3, so misses are understated and the DPS is too high"
+    },
+    "rotation": {
+     "winner": [
+      "no down-ranking",
+      "Wrath before Starfire"
+     ],
+     "gain_percent": 2.89
+    },
+    "played": {
+     "steps": [
+      {
+       "spell_id": 8924,
+       "casts": 5.9,
+       "damage_percent": 19.8,
+       "when": "keep it up",
+       "cooldown": false,
+       "name": "Moonfire",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_starfall.jpg"
+      },
+      {
+       "spell_id": 5178,
+       "casts": 30.4,
+       "damage_percent": 80.2,
+       "when": "filler",
+       "cooldown": false,
+       "name": "Wrath",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_abolishmagic.jpg"
+      },
+      {
+       "spell_id": 1259799,
+       "casts": 1.0,
+       "damage_percent": 0.0,
+       "when": null,
+       "cooldown": true,
+       "name": "Elune's Light",
+       "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_moonglow.jpg"
+      }
+     ],
+     "pet_damage_percent": null,
+     "auto_damage_percent": null
+    }
+   },
+   "was": {
+    "t": 1796637181378,
+    "level": 14,
+    "own": 18.4,
+    "boss": null,
+    "loot": null
+   }
+  }
+ ],
+ "missing": [
+  {
+   "slug": "Jörgen-Collander",
+   "reason": "HTTP 404 for /profile/wow/character/j%C3%B6rgen-collander"
+  }
+ ]
+}
