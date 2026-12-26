@@ -1,0 +1,510 @@
+{
+ "generated": 1797522023354,
+ "runs": [
+  {
+   "id": "2026-12-16-2153-blackmaw-hold",
+   "dungeon": "Blackmaw Hold",
+   "date": "2026-12-16",
+   "start": "21:45",
+   "end": "22:51",
+   "minutes": 66.2,
+   "clears": 1,
+   "end_boss": "Varrox Bleakhoof",
+   "image": null,
+   "bosses": [
+    {
+     "boss": "Impaan the Imprisoner",
+     "seconds": 46.3,
+     "wipes": 0
+    },
+    {
+     "boss": "Bonesnout the Unbroken",
+     "seconds": 21.9,
+     "wipes": 0
+    },
+    {
+     "boss": "Withermaw",
+     "seconds": 29.3,
+     "wipes": 0
+    },
+    {
+     "boss": "Unbound Spirit",
+     "seconds": 162.4,
+     "wipes": 0
+    },
+    {
+     "boss": "Elder Shaman Bloodmane",
+     "seconds": 23.9,
+     "wipes": 0
+    },
+    {
+     "boss": "Blackmaw Behemoth",
+     "seconds": 96.5,
+     "wipes": 0
+    },
+    {
+     "boss": "Varrox Bleakhoof",
+     "seconds": 40.1,
+     "wipes": 0
+    }
+   ],
+   "wiped_only": [],
+   "deaths": 2,
+   "boss_deaths": 0,
+   "mobs": 304,
+   "players": [
+    {
+     "name": "Macke Helig",
+     "slug": "Macke-Helig",
+     "pug": false,
+     "boss_dps": 0.0,
+     "boss_hps": 242.9,
+     "deaths": 1
+    },
+    {
+     "name": "Uneven Holiness",
+     "slug": "Uneven-Holiness",
+     "pug": false,
+     "boss_dps": 231.4,
+     "boss_hps": 8.5,
+     "deaths": 0
+    },
+    {
+     "name": "Nevux Forever",
+     "slug": "Nevux-Forever",
+     "pug": false,
+     "boss_dps": 192.0,
+     "boss_hps": 6.9,
+     "deaths": 1
+    },
+    {
+     "name": "Gunnar Gulsot",
+     "slug": "Gunnar-Gulsot",
+     "pug": false,
+     "boss_dps": 190.7,
+     "boss_hps": 6.4,
+     "deaths": 0
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-2238-blackrock-depths",
+   "dungeon": "Blackrock Depths",
+   "date": "2026-12-14",
+   "start": "22:31",
+   "end": "23:30",
+   "minutes": 58.3,
+   "clears": 1,
+   "end_boss": null,
+   "image": "https://render.worldofwarcraft.com/eu/zones/blackrock-depths-small.jpg",
+   "bosses": [
+    {
+     "boss": "High Interrogator Gerstahn",
+     "seconds": 16.7,
+     "wipes": 0
+    },
+    {
+     "boss": "Lord Roccor",
+     "seconds": 27.8,
+     "wipes": 0
+    },
+    {
+     "boss": "Houndmaster Grebmar",
+     "seconds": 36.6,
+     "wipes": 0
+    },
+    {
+     "boss": "Ring of Law",
+     "seconds": 20.6,
+     "wipes": 0
+    },
+    {
+     "boss": "Pyromancer Loregrain",
+     "seconds": 10.5,
+     "wipes": 0
+    },
+    {
+     "boss": "Warder Stilgiss",
+     "seconds": 27.2,
+     "wipes": 0
+    },
+    {
+     "boss": "Fineous Darkvire",
+     "seconds": 58.5,
+     "wipes": 0
+    },
+    {
+     "boss": "Lord Incendius",
+     "seconds": 20.4,
+     "wipes": 0
+    }
+   ],
+   "wiped_only": [],
+   "deaths": 4,
+   "boss_deaths": 0,
+   "mobs": 311,
+   "players": [
+    {
+     "name": "Uneven Holiness",
+     "slug": "Uneven-Holiness",
+     "pug": false,
+     "boss_dps": 368.3,
+     "boss_hps": 25.3,
+     "deaths": 0
+    },
+    {
+     "name": "Nevux Forever",
+     "slug": "Nevux-Forever",
+     "pug": false,
+     "boss_dps": 302.7,
+     "boss_hps": 6.5,
+     "deaths": 1
+    },
+    {
+     "name": "Gunnar Gulsot",
+     "slug": "Gunnar-Gulsot",
+     "pug": false,
+     "boss_dps": 260.3,
+     "boss_hps": 7.1,
+     "deaths": 1
+    },
+    {
+     "name": "Macke Helig",
+     "slug": "Macke-Helig",
+     "pug": false,
+     "boss_dps": 0.3,
+     "boss_hps": 237.0,
+     "deaths": 2
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-2133-the-temple-of-atal-hakkar",
+   "dungeon": "The Temple of Atal'Hakkar",
+   "date": "2026-12-14",
+   "start": "21:15",
+   "end": "22:10",
+   "minutes": 54.6,
+   "clears": 1,
+   "end_boss": "Shade of Eranikus",
+   "image": "https://render.worldofwarcraft.com/eu/zones/the-temple-of-atalhakkar-small.jpg",
+   "bosses": [
+    {
+     "boss": "Morphaz",
+     "seconds": 34.4,
+     "wipes": 0
+    },
+    {
+     "boss": "Jammal'an the Prophet",
+     "seconds": 42.7,
+     "wipes": 0
+    },
+    {
+     "boss": "Dreamscythe",
+     "seconds": 17.6,
+     "wipes": 0
+    },
+    {
+     "boss": "Weaver",
+     "seconds": 22.8,
+     "wipes": 0
+    },
+    {
+     "boss": "Avatar of Hakkar",
+     "seconds": 18.2,
+     "wipes": 0
+    },
+    {
+     "boss": "Shade of Eranikus",
+     "seconds": 47.4,
+     "wipes": 0
+    },
+    {
+     "boss": "Atal'alarion",
+     "seconds": 15.2,
+     "wipes": 0
+    }
+   ],
+   "wiped_only": [],
+   "deaths": 1,
+   "boss_deaths": 0,
+   "mobs": 331,
+   "players": [
+    {
+     "name": "Gunnar Gulsot",
+     "slug": "Gunnar-Gulsot",
+     "pug": false,
+     "boss_dps": 342.7,
+     "boss_hps": 2.8,
+     "deaths": 0
+    },
+    {
+     "name": "Uneven Holiness",
+     "slug": "Uneven-Holiness",
+     "pug": false,
+     "boss_dps": 317.7,
+     "boss_hps": 14.3,
+     "deaths": 0
+    },
+    {
+     "name": "Nevux Forever",
+     "slug": "Nevux-Forever",
+     "pug": false,
+     "boss_dps": 241.0,
+     "boss_hps": 1.9,
+     "deaths": 1
+    },
+    {
+     "name": "Macke Helig",
+     "slug": "Macke-Helig",
+     "pug": false,
+     "boss_dps": 0.0,
+     "boss_hps": 140.6,
+     "deaths": 0
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-2213-maraudon",
+   "dungeon": "Maraudon",
+   "date": "2026-12-08",
+   "start": "22:13",
+   "end": "22:25",
+   "minutes": 23.0,
+   "clears": 2,
+   "end_boss": "Princess Theradras",
+   "image": "https://render.worldofwarcraft.com/eu/zones/maraudon-small.jpg",
+   "bosses": [
+    {
+     "boss": "Tinkerer Gizlock",
+     "seconds": 20.6,
+     "wipes": 0
+    },
+    {
+     "boss": "Princess Theradras",
+     "seconds": 49.3,
+     "wipes": 0
+    },
+    {
+     "boss": "Rotgrip",
+     "seconds": 20.9,
+     "wipes": 0
+    }
+   ],
+   "wiped_only": [],
+   "deaths": 0,
+   "boss_deaths": 0,
+   "mobs": 67,
+   "players": [
+    {
+     "name": "Gunnar Gulsot",
+     "slug": "Gunnar-Gulsot",
+     "pug": false,
+     "boss_dps": 254.6,
+     "boss_hps": 35.7,
+     "deaths": 0
+    },
+    {
+     "name": "Nevux Forever",
+     "slug": "Nevux-Forever",
+     "pug": false,
+     "boss_dps": 207.7,
+     "boss_hps": 10.9,
+     "deaths": 0
+    },
+    {
+     "name": "Uneven Holiness",
+     "slug": "Uneven-Holiness",
+     "pug": false,
+     "boss_dps": 137.5,
+     "boss_hps": 22.3,
+     "deaths": 0
+    },
+    {
+     "name": "Macke Helig",
+     "slug": "Macke-Helig",
+     "pug": false,
+     "boss_dps": 126.2,
+     "boss_hps": 36.4,
+     "deaths": 0
+    },
+    {
+     "name": "Habbitar Zunken",
+     "slug": "Habbitar-Zunken",
+     "pug": false,
+     "boss_dps": 83.3,
+     "boss_hps": 6.5,
+     "deaths": 0
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-2206-alcaz-prison",
+   "dungeon": "Alcaz Prison",
+   "date": "2026-12-07",
+   "start": "22:00",
+   "end": "22:25",
+   "minutes": 24.4,
+   "clears": 1,
+   "end_boss": "Blazeroar",
+   "image": null,
+   "bosses": [
+    {
+     "boss": "Overseer Wrex",
+     "seconds": 33.9,
+     "wipes": 1
+    },
+    {
+     "boss": "Tidemistress Ca'zass",
+     "seconds": 29.8,
+     "wipes": 0
+    },
+    {
+     "boss": "The Questioner",
+     "seconds": 67.2,
+     "wipes": 0
+    },
+    {
+     "boss": "Katerina the Cleaner",
+     "seconds": 66.0,
+     "wipes": 0
+    },
+    {
+     "boss": "Blazeroar",
+     "seconds": 88.9,
+     "wipes": 0
+    }
+   ],
+   "wiped_only": [],
+   "deaths": 1,
+   "boss_deaths": 1,
+   "mobs": 72,
+   "players": [
+    {
+     "name": "Macke Helig",
+     "slug": "Macke-Helig",
+     "pug": false,
+     "boss_dps": 0.2,
+     "boss_hps": 246.8,
+     "deaths": 0
+    },
+    {
+     "name": "Gunnar Gulsot",
+     "slug": "Gunnar-Gulsot",
+     "pug": false,
+     "boss_dps": 242.9,
+     "boss_hps": 9.2,
+     "deaths": 0
+    },
+    {
+     "name": "Uneven Holiness",
+     "slug": "Uneven-Holiness",
+     "pug": false,
+     "boss_dps": 214.8,
+     "boss_hps": 11.2,
+     "deaths": 0
+    },
+    {
+     "name": "Nevux Forever",
+     "slug": "Nevux-Forever",
+     "pug": false,
+     "boss_dps": 214.1,
+     "boss_hps": 6.0,
+     "deaths": 1
+    },
+    {
+     "name": "Habbitar Zunken",
+     "slug": "Habbitar-Zunken",
+     "pug": false,
+     "boss_dps": 107.5,
+     "boss_hps": 0.0,
+     "deaths": 0
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-2128-alcaz-prison",
+   "dungeon": "Alcaz Prison",
+   "date": "2026-12-07",
+   "start": "21:24",
+   "end": "21:58",
+   "minutes": 34.2,
+   "clears": 1,
+   "end_boss": "Blazeroar",
+   "image": null,
+   "bosses": [
+    {
+     "boss": "Overseer Wrex",
+     "seconds": 21.6,
+     "wipes": 1
+    },
+    {
+     "boss": "Tidemistress Ca'zass",
+     "seconds": 25.7,
+     "wipes": 0
+    },
+    {
+     "boss": "Katerina the Cleaner",
+     "seconds": 60.8,
+     "wipes": 0
+    },
+    {
+     "boss": "Blazeroar",
+     "seconds": 95.4,
+     "wipes": 0
+    },
+    {
+     "boss": "The Questioner",
+     "seconds": 66.8,
+     "wipes": 0
+    }
+   ],
+   "wiped_only": [],
+   "deaths": 0,
+   "boss_deaths": 0,
+   "mobs": 88,
+   "players": [
+    {
+     "name": "Gunnar Gulsot",
+     "slug": "Gunnar-Gulsot",
+     "pug": false,
+     "boss_dps": 224.6,
+     "boss_hps": 7.0,
+     "deaths": 0
+    },
+    {
+     "name": "Nevux Forever",
+     "slug": "Nevux-Forever",
+     "pug": false,
+     "boss_dps": 221.1,
+     "boss_hps": 4.2,
+     "deaths": 0
+    },
+    {
+     "name": "Uneven Holiness",
+     "slug": "Uneven-Holiness",
+     "pug": false,
+     "boss_dps": 185.6,
+     "boss_hps": 27.9,
+     "deaths": 0
+    },
+    {
+     "name": "Macke Helig",
+     "slug": "Macke-Helig",
+     "pug": false,
+     "boss_dps": 0.0,
+     "boss_hps": 146.5,
+     "deaths": 0
+    },
+    {
+     "name": "Habbitar Zunken",
+     "slug": "Habbitar-Zunken",
+     "pug": false,
+     "boss_dps": 112.4,
+     "boss_hps": 1.1,
+     "deaths": 0
+    }
+   ]
+  }
+ ]
+}
